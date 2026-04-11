@@ -147,8 +147,8 @@ AI-powered-attendance-management-system/
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/Abhinav-gupta-123/AI-powered-attendance-management-system-.git
-cd AI-powered-attendance-management-system-
+git clone https://github.com/Aadish-Sanghvi/AI-powered-attendance-management-system.git
+cd AI-powered-attendance-management-system
 
 # 2. Setup Virtual Environment
 python -m venv venv
@@ -191,7 +191,7 @@ FaceAttend AI is under active development. My current engineering focus is on:
 
 <div align="center">
 
-**Abhinav Gupta**
+**Aadish Sanghvi**
 
 [![GitHub](https://img.shields.io/badge/GitHub-Abhinav--gupta--123-181717?style=for-the-badge&logo=github)](https://github.com/Abhinav-gupta-123)
 
@@ -199,6 +199,6 @@ FaceAttend AI is under active development. My current engineering focus is on:
 
 ### ⭐ If this project impressed you, drop a star!
 
-*Built with 💜 by Abhinav Gupta | Always improving, never stopping.*
+*Built with 💜 by Aadish Sanghvi | Always improving, never stopping.*
 
 </div>
