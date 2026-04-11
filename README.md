@@ -193,6 +193,8 @@ FaceAttend AI is under active development. My current engineering focus is on:
 
 **Aadish Sanghvi**
 
+[![GitHub](https://img.shields.io/badge/GitHub-Aadish-Sanghvi-181717?style=for-the-badge&logo=github)](https://github.com/Aadish-Sanghvi)
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer&animation=fadeIn" width="100%"/>
 
 ### ⭐ If this project impressed you, drop a star!
